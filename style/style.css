@@ -1,0 +1,52 @@
+body {
+  background-color:#FFC0CB; 
+}
+
+
+.Welcome {
+	 color: #A52A2A;
+  font-size: 40px;
+}
+.Navigation {
+	 color: #CD5C5C;
+  font-size: 40px;
+}
+.Ayza {
+	 color: #FF6347;
+  font-size: 25px; 
+}
+.Contact {
+	 color: #8B0000;
+  font-size: 25px; 
+}
+.Photo {
+	 color: #8B0000;
+  font-size: 25px; 
+}
+
+.Cat {
+	 color: #A52A2A;
+  font-size: 30px; 
+}
+
+.Menu {
+	 color: #8B0000;
+  font-size: 25px; 
+}
+
+
+img {
+  border: 5px solid black;   
+  border-radius: 10px;      
+  padding: 1px;              
+}
+
+.Mail {
+	 color: #8B0000;
+  font-size: 25px; 
+}
+
+.Number {
+	 color: #8B0000;
+  font-size: 25px; 
+}
